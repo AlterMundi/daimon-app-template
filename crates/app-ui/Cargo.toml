@@ -1,0 +1,12 @@
+[package]
+name = "app-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Placeholder UI crate. Will emit A2UI messages once the A2UI contract is fixed."
+
+[lints]
+workspace = true
+
+[dependencies]

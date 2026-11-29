@@ -1,0 +1,18 @@
+[package]
+name = "app-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "MCP server over stdio for a daimon app. Every action in app-core is an MCP tool."
+
+[lints]
+workspace = true
+
+[dependencies]
+app-core.workspace = true
+serde_json.workspace = true
+
+[[bin]]
+name = "app-mcp"
+path = "src/main.rs"

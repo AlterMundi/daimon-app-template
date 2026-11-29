@@ -1,0 +1,18 @@
+[package]
+name = "app-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Command-line surface for a daimon app. Every action in app-core is a subcommand."
+
+[lints]
+workspace = true
+
+[dependencies]
+app-core.workspace = true
+serde_json.workspace = true
+
+[[bin]]
+name = "app-cli"
+path = "src/main.rs"
